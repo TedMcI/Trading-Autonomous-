@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ciq-factor-system"
+version = "0.1.0"
+description = "Robust trading intelligence system for S&P Capital IQ Pro exports"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24",
+  "pandas>=2.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["ciq_factor_system*"]

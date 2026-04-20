@@ -1,0 +1,4 @@
+company_id,ticker,filing_date,revenue,ebitda,net_income,debt,cash,roe
+1,AAPL,2024-01-01,1000,300,200,500,200,0.25
+2,MSFT,2024-01-01,900,250,180,400,250,0.22
+3,GOOGL,2024-01-01,800,200,150,300,200,0.20
